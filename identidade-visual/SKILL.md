@@ -1,6 +1,6 @@
 ---
 name: identidade-visual
-description: Cria identidade visual completa de uma marca em 4 etapas com aprovação do cliente: imersão (história, público, mercado e concorrência), moodboards, 3 alternativas de identidade (logo, tipografia, cores, mockups) e entrega final organizada no Google Drive com logo em vetor, apresentação, manual de marca, fontes e preview de site. Use sempre que pedirem identidade visual, logo, logotipo, marca, branding, rebranding, redesign de logo, moodboard, manual de marca ou brandbook, mesmo que a pessoa só diga "preciso de um logo pra um cliente" ou cite uma etapa solta do processo.
+description: "Cria identidade visual completa de uma marca em 4 etapas com aprovação do cliente: imersão (história, público, mercado e concorrência), moodboards, 3 alternativas de identidade (logo, tipografia, cores, mockups) e entrega final organizada no Google Drive com logo em vetor, apresentação, manual de marca, fontes e preview de site. Use sempre que pedirem identidade visual, logo, logotipo, marca, branding, rebranding, redesign de logo, moodboard, manual de marca ou brandbook, mesmo que a pessoa só diga 'preciso de um logo pra um cliente' ou cite uma etapa solta do processo."
 ---
 
 # Identidade visual
