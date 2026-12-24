@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Gabarito de pranchas</title>
+<!-- Apague o que não usar. A ordem de cada documento está nos arquivos de references/.
+     Isto é estrutura, não estilo: ajuste composição e ritmo ao projeto. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&display=block">
+<!-- Fontes da marca: <link rel="stylesheet" href="../fontes/Familia/fonte.css"> -->
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="prancha">
+  <p class="suave">[Marca]</p>
+  <div class="base"><h1>Moodboards</h1><p class="grande suave" style="margin-top:24px">[Mês e ano]</p></div>
+</section>
+
+<!-- ACHADOS -->
+<section class="prancha">
+  <h2 class="topo">[Conclusão da pesquisa em uma frase]</h2>
+  <div class="col c3 base">
+    <div class="item"><h3>[Achado da história]</h3><p>[O fato e o que ele muda no desenho.]</p></div>
+    <div class="item"><h3>[Achado do público]</h3><p>[O fato e o que ele muda no desenho.]</p></div>
+    <div class="item"><h3>[Achado do mercado]</h3><p>[O fato e o que ele muda no desenho.]</p></div>
+  </div>
+</section>
+
+<!-- TABELA: benchmark, requisitos ou comparativo -->
+<section class="prancha">
+  <h2 class="topo">[O que o setor repete]</h2>
+  <table>
+    <tr><th>Marca</th><th>Cor</th><th>Logo</th><th>Forte</th><th>Fraco</th></tr>
+    <tr><td>[Nome]</td><td>[Vermelho]</td><td>[Emblema]</td><td>[...]</td><td>[...]</td></tr>
+  </table>
+</section>
+
+<!-- MOSAICO DO MOODBOARD: troque os div por <img src="../refs/direcao/x.jpg"> -->
+<section class="prancha sangria" style="padding:12px">
+  <div class="mosaico">
+    <div style="grid-area:1/1/6/5;background:#c9c5bd"></div>
+    <div style="grid-area:1/5/4/8;background:#8f9a8b"></div>
+    <div style="grid-area:1/8/6/13;background:#6d7768"></div>
+    <div class="tipo" style="grid-area:4/5/6/8"><span style="font:600 64px/1 var(--f-titulo)">[Marca]</span></div>
+    <div style="grid-area:6/1/9/4;background:#b7a78f"></div>
+    <div style="grid-area:6/4/9/9;background:#3f4a3e"></div>
+    <div style="grid-area:6/9/8/13;background:#d9d4ca"></div>
+    <div class="paleta" style="grid-area:8/9/9/13"><div style="flex:4;background:#2f3a2f"></div><div style="flex:3;background:#8f9a8b"></div><div style="flex:2;background:#c98b4b"></div><div style="flex:1;background:#efeae0"></div></div>
+  </div>
+</section>
+
+<!-- ANÁLISE DA DIREÇÃO -->
+<section class="prancha">
+  <div class="col c-5-7 cresce">
+    <div style="display:flex;flex-direction:column"><h2>[Nome da direção]</h2><p class="grande base">[Tese em uma frase.]</p></div>
+    <ul class="base">
+      <li><b>Diz da marca:</b> [...]</li><li><b>Forma:</b> [...]</li><li><b>Cor:</b> [...]</li><li><b>Letra:</b> [...]</li><li><b>Ponto forte:</b> [...]</li><li><b>Risco:</b> [...]</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ABERTURA DA ALTERNATIVA: vista a prancha com as variáveis da marca -->
+<section class="prancha centro" style="--fundo:#2f3a2f;--tinta:#efeae0">
+  <div class="logo" style="width:900px;height:420px;display:grid;place-items:center"><!-- <img src="a/logo/SVG/marca_principal_negativa.svg"> --><h1>[logo]</h1></div>
+</section>
+
+<!-- CORES -->
+<section class="prancha sangria">
+  <div class="paleta">
+    <div style="flex:55;background:#2f3a2f;color:#efeae0"><b>[Dominante]</b>#2F3A2F<br>RGB 47 58 47</div>
+    <div style="flex:25;background:#efeae0;color:#2f3a2f"><b>[Apoio]</b>#EFEAE0<br>RGB 239 234 224</div>
+    <div style="flex:20;background:#c98b4b;color:#1b211b"><b>[Destaque]</b>#C98B4B<br>RGB 201 139 75</div>
+  </div>
+</section>
+
+<!-- APLICAÇÕES -->
+<section class="prancha sangria">
+  <div class="col c2 cresce" style="gap:0">
+    <div class="cena" style="background:#d8d3c8"><div class="cartao" style="background:#2f3a2f;color:#efeae0"><h3>[logo]</h3></div></div>
+    <div class="cena" style="background:#8f9a8b"><div class="app" style="background:#efeae0"><h3>[S]</h3></div></div>
+  </div>
+</section>
+
+<!-- PREVIEW DO SITE: print do index.html -->
+<section class="prancha centro" style="--fundo:#e4e0d8"><div class="janela" style="width:1360px"><div style="height:760px;background:#fff" class="cena"><h3>[print do site em 1440px]</h3></div></div></section>
+
+</body>
+</html>
