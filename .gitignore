@@ -2,3 +2,5 @@ __pycache__/
 node_modules/
 *.skill
 .DS_Store
+# projetos de cliente não entram no repo das skills
+*-id/

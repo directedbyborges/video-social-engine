@@ -26,6 +26,8 @@ entrega/<Marca> - Identidade Visual/
 └── 09_Pesquisa-e-Processo/   pesquisa, moodboards, alternativas
 ```
 
+Gere tudo por um script só (`final/montar.sh`): mudou o logo ou uma cor, roda de novo e nenhuma peça fica com a versão antiga.
+
 **Apresentação** vende a ideia: contexto, conceito, logo, aplicações. De 10 a 15 pranchas.
 
 **Manual** ensina a usar: conceito em uma prancha; versões e quando usar cada uma; área de proteção medida por um elemento do próprio logo; tamanho mínimo em px e mm (o que passou na folha de teste); cores com códigos e proporção; tipografia com hierarquia e substituta de sistema; fundos permitidos; usos errados desenhados; grafismos, ícones e estilo de foto; aplicações; tom de voz se a pesquisa sustentar.

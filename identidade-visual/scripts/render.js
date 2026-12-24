@@ -40,7 +40,7 @@ const { chromium } = require('playwright');
         const ox = Math.min(A.b.right, B.b.right) - Math.max(A.b.left, B.b.left), oy = Math.min(A.b.bottom, B.b.bottom) - Math.max(A.b.top, B.b.top);
         if (ox > 4 && oy > .35 * Math.min(A.b.height, B.b.height)) r.push(['ERRO', n, `textos sobrepostos: "${corta(A.e)}" x "${corta(B.e)}"`]);
       }
-      const pal = txt.reduce((s, t) => s + t.e.textContent.trim().split(/\s+/).length, 0);
+      const pal = txt.filter(t => !txt.some(o => o !== t && o.e.contains(t.e))).reduce((s, t) => s + t.e.innerText.trim().split(/\s+/).length, 0);
       if (pal > 130) r.push(['AVISO', n, `${pal} palavras: resuma ou divida`]);
     });
     return r;

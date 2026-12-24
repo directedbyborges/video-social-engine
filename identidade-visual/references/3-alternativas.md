@@ -71,7 +71,7 @@ Papéis claros (dominante, apoio, destaque, neutros) e proporção de uso. Compa
 Mínimo de 5 por alternativa, escolhidas pelo uso real da marca (requisitos), entre: fachada, cartão, embalagem, uniforme, sacola, veículo, ícone de app, perfil e 3 posts de Instagram, papelaria, cardápio, site.
 
 - **Planas e digitais** (post, cartão, app, site): em HTML/CSS com os SVGs. Ficam exatas.
-- **Fotográficas**: ferramenta de mockup conectada (Magnific `mockups_generate`, Brave Lab, Canva, Adobe) recebendo o PNG do logo pronto. Informe o custo antes. Confira letra por letra: se o logo saiu deformado, refaça ou aplique o PNG por cima da cena vazia.
+- **Fotográficas**: ferramenta de mockup conectada (Magnific `mockups_generate`, Brave Lab, Canva, Adobe) recebendo o PNG do logo pronto. Informe o custo antes. Confira letra por letra: se o logo saiu deformado, refaça ou aplique o PNG por cima da cena vazia. O arquivo gerado no Magnific vem de `pikaso.cdnpk.net`: se a rede bloquear, siga com cenas em SVG e peça a liberação no fim.
 - **Sem ferramenta de mockup**: monte cenas em CSS/SVG (perspectiva, sombra, material). Honesto e limpo vale mais que foto falsa.
 
 Repita as mesmas 5 aplicações nas três, para comparar a marca e não o mockup. Inclua a primeira dobra de um site com texto real da marca.

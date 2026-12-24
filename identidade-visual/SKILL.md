@@ -49,7 +49,7 @@ projeto.json   pesquisa.md   refs/   fontes/   moodboards/   alternativas/{a,b,c
 ## Preparação (uma vez por sessão)
 
 ```bash
-pip install --break-system-packages -q fonttools uharfbuzz brotli
+pip install --break-system-packages -q fonttools uharfbuzz brotli skia-pathops
 export NODE_PATH=$(npm root -g)
 ```
 

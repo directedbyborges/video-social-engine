@@ -13,7 +13,7 @@ De 8 a 12 imagens por direção, misturando assuntos: marca e logo, tipografia, 
 Use o que estiver disponível, nesta ordem:
 
 1. Imagens ou pasta do Pinterest que o usuário mandar.
-2. **Pinterest, Behance** e sites de imagem, pelo navegador ou por requisição, se a rede permitir. O Pinterest mostra pouco sem login: se travar, passe ao usuário 3 termos de busca prontos por direção e siga com as outras fontes.
+2. **Pinterest, Behance** e sites de imagem, pelo navegador ou por requisição, se a rede permitir. O Pinterest mostra pouco sem login. Behance e Unsplash recusam acesso automático (403/401); não insista. Se travar, passe ao usuário 3 termos de busca prontos por direção e siga com as outras fontes.
 3. **Bancos de imagem conectados** (Magnific/Freepik `stock_search`, Unsplash, Canva, Adobe Stock). A busca e a prévia costumam ser grátis; baixar o original pode cobrar.
 4. **Geração de imagem** só para preencher lacuna, identificada como gerada.
 

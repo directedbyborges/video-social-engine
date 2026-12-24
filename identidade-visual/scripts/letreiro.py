@@ -6,6 +6,7 @@ Tracking em milésimos de em, como no Illustrator. A caixa sai justa no desenho.
 """
 import argparse, io, re
 from xml.sax.saxutils import quoteattr
+import pathops
 import uharfbuzz as hb
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -66,7 +67,11 @@ x1, y1 = max(c[2] for c in caixas), max(c[3] for c in caixas)
 paths = []
 for i, (ch, nome, m) in enumerate(itens):
     sp = SVGPathPen(glifos, ntos=lambda v: f"{v:.2f}".rstrip("0").rstrip("."))
-    glifos[nome].draw(TransformPen(sp, m[:4] + (m[4] - x0, m[5] - y0)))
+    # Une contornos sobrepostos: sem isso, vazar a letra com evenodd abre buracos no desenho.
+    limpo = pathops.Path()
+    glifos[nome].draw(TransformPen(limpo.getPen(glyphSet=glifos), m[:4] + (m[4] - x0, m[5] - y0)))
+    limpo.simplify(fix_winding=True, keep_starting_points=False)
+    limpo.draw(sp)
     ident = f"l{i}-" + re.sub(r"\W", "", ch, flags=re.A)
     paths.append(f"  <path id={quoteattr(ident)} d={quoteattr(sp.getCommands())}/>")
 open(a.saida, "w").write(
